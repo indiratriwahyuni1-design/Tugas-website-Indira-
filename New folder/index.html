@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Blogger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Mini Blogger</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="login.html" id="loginBtn">Login</a>
+    </nav>
+</header>
+
+<section class="container">
+    <h3>Tulis Post Baru</h3>
+
+    <textarea id="postInput" placeholder="Tulis sesuatu..."></textarea>
+    <button onclick="addPost()">Posting</button>
+
+    <h3>Daftar Post</h3>
+    <div id="postList"></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
+
